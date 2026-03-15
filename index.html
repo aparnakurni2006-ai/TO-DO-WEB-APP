@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Task Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Smart Task Dashboard</h1>
+
+<div class="stats">
+
+<div class="card total">
+<h3>Total Tasks</h3>
+<p id="total">0</p>
+</div>
+
+<div class="card completed">
+<h3>Completed</h3>
+<p id="completed">0</p>
+</div>
+
+<div class="card pending">
+<h3>Pending</h3>
+<p id="pending">0</p>
+</div>
+
+</div>
+
+<div class="progress">
+<div id="progressBar"></div>
+</div>
+
+<div class="task-input">
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<select id="category">
+<option>Work</option>
+<option>Study</option>
+<option>Personal</option>
+<option>Health</option>
+</select>
+
+<input type="datetime-local" id="date">
+
+<button onclick="addTask()">Add Task</button>
+
+</div>
+
+<div class="controls">
+
+<input type="text" id="search" placeholder="Search..." onkeyup="searchTask()">
+
+<select onchange="filterTasks(this.value)">
+<option value="all">All</option>
+<option value="pending">Pending</option>
+<option value="completed">Completed</option>
+</select>
+
+<button onclick="toggleTheme()">Dark Mode</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
